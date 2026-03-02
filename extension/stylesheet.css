@@ -1,0 +1,25 @@
+.pr-status-label {
+    display: inline-flex;
+    align-items: center;
+    padding: 0 7px;
+    font-size: 12px;
+    font-weight: 500;
+    line-height: 18px;
+    border-radius: 2em;
+    margin-left: 8px;
+    white-space: nowrap;
+    border-width: 1px;
+    border-style: solid;
+}
+
+.pr-status-label[data-status="approved"] {
+    background-color: rgba(63, 185, 80, 0.3);
+    color: #3fb950;
+    border-color: #3fb950;
+}
+
+.pr-status-label[data-status="rejected"] {
+    background-color: rgba(250, 94, 85, 0.3);
+    color: #fa5e55;
+    border-color: #fa5e55;
+}

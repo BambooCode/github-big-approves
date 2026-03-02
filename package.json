@@ -1,0 +1,17 @@
+{
+    "name": "github-big-approves",
+    "version": "1.0.0",
+    "main": "index.js",
+    "repository": "",
+    "author": "jfrutos",
+    "license": "MIT",
+    "private": false,
+    "devDependencies": {
+        "jest": "^29.7.0",
+        "puppeteer": "^23.10.0"
+    },
+    "scripts": {
+        "build": "node ./build.js",
+        "e2e": "jest extension/tests"
+    }
+}

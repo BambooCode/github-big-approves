@@ -1,0 +1,30 @@
+{
+  "name": "Github Big Approves",
+  "version": "1.0.0",
+  "description": "Show PR approval status labels in pull request lists",
+  "manifest_version": 3,
+  "permissions": [
+    "storage",
+    "tabs",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://github.com/*",
+    "https://api.github.com/*"
+  ],
+  "icons": {
+    "16": "images/github-avatars16.png",
+    "32": "images/github-avatars32.png",
+    "48": "images/github-avatars48.png",
+    "128": "images/github-avatars128.png"
+  },
+  "options_ui": {
+    "page": "options.html"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html"
+  }
+}
